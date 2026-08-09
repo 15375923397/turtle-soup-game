@@ -1,0 +1,1 @@
+list.innerHTML=stories.map((x,i)=>`<button onclick="localStorage.game=i;location.href='room.html'">${x.name}</button>`).join('');
